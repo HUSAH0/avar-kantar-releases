@@ -1,6 +1,16 @@
 {
   "versions": [
     {
+      "version": "2.61",
+      "notes": {
+        "tr": "• Termal fiş yazıcıları: rulo genişliği (58/80 mm ya da elle girilen genişlik), basılabilir alan, fiş sonu boşluğu ve otomatik kâğıt kesme ayarlanabilir; kâğıt fişin boyu kadar kullanılır (Ayarlar › Yazıcı)\n• Etiket yazıcıları: hazır kesilmiş etiketlere baskı ve hazır etiket şablonuna serbest yerleşim\n• Nokta vuruşlu yazıcılar: sürekli form (Fanfold) kâğıdı eklendi; bazı yazıcılarda yazının yatayda daralması düzeltildi; matbu formlarda alanlar artık tam yerine basılır\n• Ayarlar kendiliğinden kaydedilir\n• Ekran kilidi artık Ayarlar › Görünüm altında\n• Küçük düzeltmeler ve kararlılık iyileştirmeleri",
+        "en": "• Thermal receipt printers: roll width (58/80 mm or a custom width), printable area, end-of-receipt gap and automatic paper cut can be adjusted; paper is used only as long as the receipt (Settings › Printer)\n• Label printers: printing on pre-cut labels and free placement onto ready label templates\n• Dot-matrix printers: continuous (fanfold) paper added; horizontal squeezing of text on some printers fixed; fields on pre-printed forms now print exactly in place\n• Settings are saved automatically\n• Screen lock is now under Settings › Appearance\n• Minor fixes and stability improvements",
+        "ar": "• طابعات الإيصالات الحرارية: يمكن ضبط عرض اللفة (58/80 مم أو عرض تحدّده بنفسك) ومساحة الطباعة والمسافة بعد الإيصال والقص التلقائي للورق، ويُستهلك من الورق بطول الإيصال فقط (الإعدادات › الطابعة)\n• طابعات الملصقات: الطباعة على ملصقات مقصوصة مسبقاً، مع حرية توزيع الحقول على قوالب الملصقات الجاهزة\n• الطابعات النقطية: إضافة الورق المتصل (Fanfold)، وإصلاح انضغاط الكتابة أفقياً في بعض الطابعات، وطباعة الحقول في مكانها بالضبط على النماذج المطبوعة مسبقاً\n• تُحفظ الإعدادات تلقائياً\n• قفل الشاشة أصبح في الإعدادات › المظهر\n• إصلاحات صغيرة وتحسينات في الثبات",
+        "ru": "• Термопринтеры чеков: настраиваются ширина рулона (58/80 мм или своя ширина), область печати, отступ после чека и автоматическая обрезка бумаги; расходуется ровно столько бумаги, сколько занимает чек (Настройки › Принтер)\n• Принтеры этикеток: печать на готовых вырубленных этикетках и свободное размещение полей на готовых шаблонах\n• Матричные принтеры: добавлена непрерывная (фальцованная) бумага; исправлено горизонтальное сжатие текста на некоторых принтерах; поля на бланках с типографской печатью теперь печатаются точно на месте\n• Настройки сохраняются автоматически\n• Блокировка экрана теперь в Настройки › Внешний вид\n• Мелкие исправления и повышение стабильности"
+      },
+      "manifest": "v/2.61.json"
+    },
+    {
       "version": "2.60",
       "notes": {
         "tr": "• İsteğe bağlı ekran kilidi: belirlenen süre işlem yapılmazsa ekran kilitlenir, kendi şifrenizle açılır (Ayarlar › Kullanıcılar)\n• Güvenlik iyileştirmeleri: yöneticiler «Kayıtları Denetle» ile kayıtların sonradan değiştirilip değiştirilmediğini kontrol edebilir\n• Uzun listeler (plaka seçici, cariler) artık anında açılır\n• Özel temalar: renkleri kendi zevkinize göre ayarlayın\n• Yazdırma iyileştirmeleri: fiş düzeni her kâğıt boyutu ve yönü için ayrı ayarlanır, logo ve firma başlığı eklenebilir\n• Performans iyileştirmeleri: daha hızlı ve daha kararlı çalışma",
@@ -36,17 +46,8 @@
         "ar": "• جديد: اللوحة الحية — تابع التطبيقات والمركبات المنتظرة والتقارير من المتصفّح (الإعدادات ← اللوحة الحية).\n• جديد: أدخل أسعار المواد لترى عائد اليوم والفترة.\n• مؤشّر الكاميرا صار يعرض الحالة الصحيحة.\n• خانة السعر صارت تقبل صيغة «8.750,00» أيضاً.\n• عولجت مشكلة إقلاع كانت تظهر في بعض قواعد البيانات."
       },
       "manifest": "v/2.56.json"
-    },
-    {
-      "version": "2.55",
-      "notes": {
-        "tr": "• Bazı bilgisayarlarda girişten sonra beliren lisans ekranı sorunu giderildi.\n• Lisans süresi dolmak üzereyken uyarı artık program açıkken de gösteriliyor.\n• Parola kurtarma iyileştirildi; verilen yeni şifre fareyle seçilebiliyor.",
-        "en": "• Fixed the licence screen that appeared after login on some computers.\n• The licence expiry warning is now also shown while the program is running.\n• Password recovery improved; the new password can be selected with the mouse.",
-        "ar": "• عولجت مشكلة ظهور شاشة الترخيص بعد تسجيل الدخول على بعض الأجهزة.\n• تنبيه قرب انتهاء الترخيص صار يظهر أيضاً أثناء تشغيل البرنامج.\n• تحسّنت استعادة كلمة المرور، ويمكن تحديد كلمة المرور الجديدة بالفأرة."
-      },
-      "manifest": "v/2.55.json"
     }
   ],
-  "sig": "bba588d1a1be3f5e6776cc3e2c5fa80a6994c1f4d95bf9ae46a9fc45037c4196",
-  "sig2": "d8e3a1005362a1fba2430c4d3c0de9b425431c43631d97f7407892fb757a191de2e385b9dba06c9403eb3a5605cdcb3a977bbe915d2a35a015135d95e74a0b04"
+  "sig": "3cb4d11f87dcbc9fb7a07877e55fd4adeab1ad2664449a5cea3a4c623243e384",
+  "sig2": "dd6f126d8e8bbc82e455e6c39c30e28aa09f3fe8648f7b2d0d40558628afc5edb329bfc01ea0504cfab11a83fb68592ddbe4bb86da0bd818c6d8a4ccabacc50d"
 }
